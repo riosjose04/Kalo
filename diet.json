@@ -1,0 +1,56 @@
+{
+  "titulo": "Mi dieta",
+  "nota": "Lo ideal es empezar poco a poco para crear adherencia con la comida e ir subiendo de a poco. Acércate lo máximo posible a estas porciones.",
+  "semana": {
+    "lunes": { "kcal": 2100, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 550, "items": ["4 huevos", "150 g de puré de papa", "40 g de queso"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 600, "items": ["150 g de pechuga de pollo", "150 g de arroz cocido", "120 g de granos cocidos"] },
+      { "nombre": "Pre-entreno", "icono": "⚡", "kcal": 270, "items": ["100 g de yogurt griego", "20 g de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "kcal": 400, "items": ["2 huevos revueltos", "1 lata de atún", "150 g de arroz cocido", "1 banano"] }
+    ]},
+    "martes": { "kcal": 1900, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 500, "items": ["2 arepas rellenas de 80 g de pollo o carne cada una"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 500, "items": ["150 g de lomo de cerdo", "150 g de arroz cocido", "Ensalada libre", "5 g de aceite para preparación/aderezo"] },
+      { "nombre": "Merienda", "icono": "🍌", "kcal": 220, "items": ["1 barra de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "kcal": 400, "items": ["150 g de pechuga de pollo", "200 g de papa cocida", "Ensalada", "30 g de aguacate"] }
+    ]},
+    "miercoles": { "kcal": 2100, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 600, "items": ["2 burritos de atún y huevo en omelet"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 600, "items": ["150 g de carne asada", "150 g de arroz cocido", "120 g de granos cocidos"] },
+      { "nombre": "Pre-entreno", "icono": "⚡", "kcal": 270, "items": ["100 g de yogurt griego", "20 g de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "kcal": 300, "items": ["150 g de pechuga desmechada", "Plátano maduro cocido"] }
+    ]},
+    "jueves": { "kcal": 1900, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 480, "items": ["4 huevos", "2 arepas asadas pequeñas"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 450, "items": ["150 g de filete de pescado", "150 g de arroz cocido", "Vegetales al gusto", "Poco aceite para preparación"] },
+      { "nombre": "Merienda", "icono": "🍌", "kcal": 200, "items": ["1 barra de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "kcal": 490, "items": ["4 huevos", "150 g de arroz cocido", "1 banano"] }
+    ]},
+    "viernes": { "kcal": 2100, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 550, "items": ["2 arepas rellenas de 80 g de pollo o carne cada una"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 600, "items": ["150 g de carne en bistec", "150 g de arroz cocido", "120 g de granos cocidos"] },
+      { "nombre": "Pre-entreno", "icono": "⚡", "kcal": 270, "items": ["100 g de yogurt griego", "20 g de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "kcal": 350, "items": ["150 g de pechuga de pollo", "120 g de papa de bolsa en air fryer"] }
+    ]},
+    "sabado": { "kcal": 2200, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 550, "items": ["4 huevos", "2 arepas asadas pequeñas"] },
+      { "nombre": "2da comida", "icono": "🥤", "kcal": 280, "items": ["1 batido de frutas", "Agua + hielo", "50 g de yogurt griego", "1 porción de fruta"] },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 600, "items": ["150 g de lomo de cerdo", "200 g de papa", "Vegetales al gusto", "Poco aceite para preparación"] },
+      { "nombre": "Pre-entreno", "icono": "⚡", "kcal": 300, "items": ["100 g de yogurt griego", "30 g de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "libre": true, "items": ["Cena libre"], "nota": "Libre, máximo." }
+    ]},
+    "domingo": { "kcal": 1800, "comidas": [
+      { "nombre": "Desayuno", "icono": "🍳", "kcal": 500, "aprox": true, "items": ["4 huevos", "4 deditos de pollo pequeños en air fryer"] },
+      { "nombre": "2da comida", "icono": "🥤", "items": [], "nota": "Hoy no hay segunda comida." },
+      { "nombre": "Almuerzo", "icono": "🍛", "kcal": 700, "max": true, "items": ["Almuerzo libre"] },
+      { "nombre": "Merienda", "icono": "🍌", "kcal": 200, "items": ["1 barra de granola", "1 porción de fruta"] },
+      { "nombre": "Cena", "icono": "🌙", "items": ["4 huevos", "1 arepa"] }
+    ]}
+  },
+  "excepciones": {}
+}

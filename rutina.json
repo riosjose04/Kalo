@@ -1,0 +1,364 @@
+{
+  "guia": {
+    "rir": [
+      {
+        "rango": "RIR 0",
+        "texto": "Fallo muscular técnico: no podrías hacer ni una repetición más."
+      },
+      {
+        "rango": "RIR 1-2",
+        "texto": "Esfuerzo muy alto: te quedaban 1 o 2 repeticiones."
+      },
+      {
+        "rango": "RIR 3-4",
+        "texto": "Serie exigente pero controlada: te quedaban 3 o 4 repeticiones."
+      },
+      {
+        "rango": "RIR 5+",
+        "texto": "Carga ligera, de calentamiento o aproximación."
+      }
+    ],
+    "tipos": [
+      {
+        "nombre": "Aproximación",
+        "texto": "Calentar articulaciones, activar el sistema nervioso y ensayar la técnica."
+      },
+      {
+        "nombre": "Efectiva",
+        "texto": "Generar el estímulo real para ganar fuerza o masa muscular."
+      }
+    ],
+    "especiales": [
+      {
+        "nombre": "Bi-serie",
+        "texto": "Haces dos ejercicios seguidos y descansas solo al terminar los dos."
+      },
+      {
+        "nombre": "Drop set",
+        "texto": "Al terminar la serie bajas el peso y haces unas repeticiones más, sin descansar."
+      }
+    ]
+  },
+  "grupos": {
+    "Pecho": {
+      "emoji": "🦍",
+      "color": "#ef4444"
+    },
+    "Hombro": {
+      "emoji": "🏐",
+      "color": "#f97316"
+    },
+    "Tríceps": {
+      "emoji": "🔱",
+      "color": "#eab308"
+    },
+    "Espalda": {
+      "emoji": "🦅",
+      "color": "#3b82f6"
+    },
+    "Bíceps": {
+      "emoji": "💪",
+      "color": "#8b5cf6"
+    },
+    "Antebrazo": {
+      "emoji": "🦾",
+      "color": "#ec4899"
+    },
+    "Pierna": {
+      "emoji": "🦵",
+      "color": "#10b981"
+    },
+    "Glúteo": {
+      "emoji": "🍑",
+      "color": "#f472b6"
+    },
+    "Core": {
+      "emoji": "🧱",
+      "color": "#14b8a6"
+    },
+    "Cardio": {
+      "emoji": "🏃",
+      "color": "#06b6d4"
+    }
+  },
+  "ejercicios": {
+    "press-plano-banca-con-mancuernas": {
+      "nombre": "Press Plano Banca con Mancuernas",
+      "tipo": "Fuerza",
+      "grupo": "Pecho",
+      "musculos": ["Pectoral", "Tríceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/03/02891301-Dumbbell-Bench-Press_Chest_720.gif",
+      "instrucciones": "Túmbate de espaldas en el banco plano y coge las mancuernas con agarre en pronación (palmas hacia los pies), directamente sobre los hombros con los brazos totalmente extendidos. Las mancuernas no deben estar en contacto, si no una sobre cada pectoral. Junta los omóplatos y saca pecho ligeramente. Baja las mancuernas a ambos lados del pecho. Haz una pausa sin relajar y luego lleva las mancuernas a la posición inicial."
+    },
+    "press-inclinado-con-mancuernas": {
+      "nombre": "Press inclinado con Mancuernas",
+      "tipo": "Fuerza",
+      "grupo": "Pecho",
+      "musculos": ["Pectoral", "Tríceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/03/03241301-Dumbbell-Incline-Palm-in-Press_Chest_720.gif",
+      "instrucciones": "Acuéstate de espaldas en un banco inclinado (no demasiado empinado, de lo contrario trabajarás demasiado los hombros). Sostenga las mancuernas con ambas manos, con las palmas hacia adentro, los brazos ligeramente doblados y perpendiculares a su cuerpo. Baja los brazos a los lados hasta que las manos estén a la altura de los hombros. Sus codos deben estar alineados entre sí, perpendiculares a su cuerpo y paralelos al suelo. Mientras exhala, vuelva a la posición inicial sin extender los brazos o doblar los codos."
+    },
+    "pec-deck": {
+      "nombre": "Pec Deck",
+      "tipo": "Fuerza",
+      "grupo": "Pecho",
+      "musculos": ["Pectoral", "Tríceps"],
+      "imagen": "https://fitcron.com/exercise/aperturas-extendidas-en-maquina-pectoral/",
+      "instrucciones": "Sentados con la espalda bien apoyada y recta, extendemos bien los brazos a los lados y agarramos las barras de la máquina con agarre neutro (palmas mirándose entre sí). A continuación realizamos el cierre manteniendo los brazos extendidos hasta llegar a tocarse ambas manos. Después retrocedemos de forma controlada sin llegar a perder la tensión (no llegar al final para descansar)."
+    },
+    "elevaciones-laterales-con-mancuernas": {
+      "nombre": "Elevaciones Laterales con Mancuernas",
+      "tipo": "Fuerza",
+      "grupo": "Hombro",
+      "musculos": ["Trapecio", "Deltoides"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/03341301-Dumbbell-Lateral-Raise_shoulder-AFIX_720.gif",
+      "instrucciones": "De pie con la espalda recta y las piernas ligeramente separadas, agarra una  mancuerna en cada mano con las palmas hacia el cuerpo. Sin balanceo ni impulso, eleva las pesas hacia el lateral y flexiona ligeramente los codos, hasta que los brazos queden paralelos al suelo y las manos mirando hacia abajo. Aprieta los hombros y aguanta durante uno o dos segundos. Desciende de forma controlada sin descansar abajo."
+    },
+    "aperturas-posterior-en-maquina": {
+      "nombre": "Aperturas Posterior en Máquina",
+      "tipo": "Fuerza",
+      "grupo": "Hombro",
+      "musculos": ["Trapecio", "Deltoides"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/06021301-Lever-Seated-Reverse-Fly_Shoulders_720.gif",
+      "instrucciones": "Con la espalda recta coge un agarre con cada mano en pronación y sin balanceo ni impulso, lleva los soportes hacia los lados con los brazos rectos. Aprieta los hombros y aguanta durante uno o dos segundos. Retrocede de forma controlada a la posición inicial."
+    },
+    "triceps-en-polea-con-cuerda": {
+      "nombre": "Tríceps en polea con cuerda",
+      "tipo": "Fuerza",
+      "grupo": "Tríceps",
+      "musculos": ["Tríceps", "Antebrazo"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/12271301-Cable-Standing-One-Arm-Tricep-Pushdown-Overhand-Grip_Upper-Arms_720.gif",
+      "instrucciones": "De pie con las piernas ligeramente separadas y la espalda recta de cara a la polea, coge la cuerda de la polea alta y estira los brazos hacia abajo. Sube flexionando los codos de forma controlada sin llegar a relajar y vuelve a estirar."
+    },
+    "triceps-en-polea-tras-nuca": {
+      "nombre": "Tríceps en polea tras nuca",
+      "tipo": "Fuerza",
+      "grupo": "Tríceps",
+      "musculos": ["Tríceps", "Antebrazo"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/01941301-Cable-Overhead-Triceps-Extension-rope-attachment_Upper-Arms_720.gif",
+      "instrucciones": "Coloca la polea (alta o a la altura de la cadera/cabeza según la comodidad) con cuerda, sujeta cada extremo y ponte de espaldas a la máquina, da un paso al frente (o separa pies al ancho de los hombros con abdomen firme) e inclina ligeramente el torso para evitar que el cable te tire hacia atrás. Lleva los codos arriba, junto a las orejas, con los antebrazos flexionados detrás de la nuca, exhala y estira los brazos hacia arriba y al frente manteniendo los codos fijos; aguanta un segundo la contracción. Inhala y baja en 2–3 segundos hasta sentir el estiramiento completo sin perder tensión."
+    },
+    "pull-over": {
+      "nombre": "Pull Over",
+      "tipo": "Fuerza",
+      "grupo": "Espalda",
+      "musculos": ["Dorsal", "Trapecio", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/12291301-Cable-Standing-Lat-Pushdown-rope-equipment_Back_720.gif",
+      "instrucciones": "De pie, con los pies separados a la anchura de los hombros y las piernas ligeramente flexionadas. Extiende los brazos cogiendo la cuerda con las palmas hacia dentro y da un paso atrás, manteniendo la espalda recta con una leve inclinación hacia delante, con el pecho y glúteos hacia fuera, ejerciendo tensión sobre la musculatura dorsal. Manteniendo la postura, lleva la cuerda hacia los muslos (con los brazos extendidos pero desbloqueados), aguantando unos instantes la contracción de la espalda. Después, vuelve a separar el peso de forma controlada hasta el punto de partida (sin apoyar el peso para no descansar) provocando un estiramiento dorsal."
+    },
+    "jalon-con-barra-en-prono": {
+      "nombre": "Jalón con barra en prono",
+      "tipo": "Fuerza",
+      "grupo": "Espalda",
+      "musculos": ["Dorsal", "Trapecio", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/01981301-Cable-Pulldown_Back_720.gif",
+      "instrucciones": "Sentado de cara a la polea con la espalda recta, estira los brazos hacia arriba y coge la barra con las manos a la anchura de los hombros y las manos hacia delante. Flexiona los brazos llevando los codos a los costados y bajando la barra al pecho. Estira de nuevo de forma controlada"
+    },
+    "jalon-con-barra-en-prono-2": {
+      "nombre": "Jalón con barra en prono",
+      "tipo": "Fuerza",
+      "grupo": "Espalda",
+      "musculos": ["Dorsal", "Trapecio", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/26641301-Lever-Seated-Row-plate-loaded_Back_720.gif",
+      "instrucciones": "Sentado de cara a la polea con la espalda recta, estira los brazos hacia arriba y coge la barra con las manos a la anchura de los hombros y las manos hacia delante. Flexiona los brazos llevando los codos a los costados y bajando la barra al pecho. Estira de nuevo de forma controlada."
+    },
+    "remo-en-banco": {
+      "nombre": "Remo en Banco",
+      "tipo": "Fuerza",
+      "grupo": "Espalda",
+      "musculos": ["Dorsal", "Trapecio", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/13491301-Lever-Reverse-T-Bar-Row_Back_720.gif",
+      "instrucciones": "Apoyando en pecho en el banco y las piernas ligeramente flexionadas, agarraremos con las manos en supinación (palmas hacia delante). Desde esta posición estiraremos el dorsal y separaremos las escápulas para comenzar la repetición. Primero retraeremos las escápulas y acercaremos el peso lo máximo posible a nuestro pecho, intentando mover los codos hacia el cuerpo para reclutar correctamente los músculos de la espalda. Descenderemos el peso de forma controlada hasta estirar bien la espalda y los brazos para volver a comenzar una repetición."
+    },
+    "predicador-de-biceps": {
+      "nombre": "Predicador de Biceps",
+      "tipo": "Fuerza",
+      "grupo": "Bíceps",
+      "musculos": ["Antebrazo", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/16141301-Lever-Preacher-Curl-version-2_Upper-Arms_720.gif",
+      "instrucciones": "Sentado en la máquina Scott con el pecho apoyado, coge los agarres con las palmas de las manos hacia arriba (supinación). Sube las manos flexionando los codos hasta llegar cerca de la cabeza, y desciende de forma controlada, con la parte superior de los brazos siempre bien apoyada en el banco."
+    },
+    "curl-en-martillo-cruzado-con-mancuernas": {
+      "nombre": "Curl en Martillo Cruzado con Mancuernas",
+      "tipo": "Fuerza",
+      "grupo": "Bíceps",
+      "musculos": ["Antebrazo", "Bíceps"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/16571301-Dumbbell-Cross-Body-Hammer-Curl-Version-2_Upper-Arms_720.gif",
+      "instrucciones": "De pie con la espalda recta y las piernas ligeramente separadas, coge una mancuerna con cada mano y con la palma hacia el cuerpo (agarre neutro). Flexiona un codo llevando la mancuerna al pectoral opuesto. Mientras desciende, sube la otra mancuerna al pectoral contrario."
+    },
+    "curl-invertido-de-biceps-con-mancuernas": {
+      "nombre": "Curl Invertido De Bíceps Con Mancuernas",
+      "tipo": "Fuerza",
+      "grupo": "Bíceps",
+      "musculos": ["Antebrazo", "Bíceps"],
+      "imagen": "https://static.exercisedb.dev/media/nFc4FyV.gif",
+      "instrucciones": "Ponte de pie con una mancuerna en cada mano, con las palmas hacia abajo y los brazos extendidos. Sin mover la parte superior de los brazos, exhala y eleva las mancuernas contrayendo los bíceps, sigue subiendo hasta que los bíceps estén completamente contraídos y las mancuernas queden a la altura de los hombros. Mantén la contracción con una breve pausa mientras aprietas los bíceps. Inhala y baja las mancuernas lentamente hasta la posición inicial. Repite durante el número de repeticiones indicado."
+    },
+    "curl-concentrado-de-antebrazo-con-mancuerna": {
+      "nombre": "Curl Concentrado de antebrazo con Mancuerna",
+      "tipo": "Fuerza",
+      "grupo": "Antebrazo",
+      "musculos": ["Antebrazo"],
+      "imagen": "https://static.exercisedb.dev/media/nFc4FyV.gif",
+      "instrucciones": "Sentado, con el antebrazo apoyado sobre la rodilla o el banco y la palma de la mano mirando hacia abajo, sujetar firmemente la mancuerna y realizar el movimiento de subida y bajada de la muñeca, sin despegar el antebrazo del apoyo."
+    },
+    "aductor-externo-en-maquina": {
+      "nombre": "Aductor Externo en Máquina",
+      "tipo": "Fuerza",
+      "grupo": "Pierna",
+      "musculos": ["Glúteo", "Aductor", "Cuádriceps", "Gemelo"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/05971301-Lever-Seated-Hip-Abduction_Hips-FIX_720.gif",
+      "instrucciones": "Sentado en la máquina con la espalda recta, las piernas abiertas y el exterior de los muslos en los soportes. Realiza la apertura de las piernas todo lo que puedas. Después regresa lentamente a la posición inicial, sin dejar caer el peso bruscamente.."
+    },
+    "aductor-interno-en-maquina": {
+      "nombre": "Aductor Interno en Máquina",
+      "tipo": "Fuerza",
+      "grupo": "Pierna",
+      "musculos": ["Glúteo", "Aductor", "Cuádriceps", "Gemelo"],
+      "imagen": "https://fitcron.com/wp-content/uploads/2021/04/05981301-Lever-Seated-Hip-Adduction_Thighs_720.gif",
+      "instrucciones": "Sentado en la máquina con la espalda recta, las piernas abiertas y el interior de los muslos en los soportes. Realiza el cierre de las piernas llegando a juntar los soportes. Después regresa lentamente a la posición inicial, sin dejar caer el peso bruscamente."
+    }
+  },
+  "dias": {
+    "lunes": {
+      "nombre": "Push",
+      "emoji": "🏋️",
+      "ejercicios": [
+        {
+          "ejercicio": "press-plano-banca-con-mancuernas",
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 10, "kg": 4.5, "rir": 8, "descanso": "2 min"},
+            {"reps": "3", "tipo": "aproximada", "lb": 20, "kg": 9, "rir": 5, "descanso": "2 min"},
+            {"reps": "4-6", "tipo": "efectiva", "lb": 40, "kg": 18, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 35, "kg": 15, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "press-inclinado-con-mancuernas",
+          "series": [
+            {"reps": "4-6", "tipo": "efectiva", "lb": 35, "kg": 15, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 30, "kg": 13.6, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "pec-deck",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 105, "kg": 47.6, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 95, "kg": 43, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "elevaciones-laterales-con-mancuernas",
+          "series": [
+            {"reps": "5", "tipo": "aproximada", "lb": 10, "kg": 4.5, "rir": 8, "descanso": "2 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 20, "kg": 9, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 20, "kg": 9, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 15, "kg": 6.8, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "aperturas-posterior-en-maquina",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 110, "kg": 50, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 110, "kg": 50, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 100, "kg": 45.3, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "triceps-en-polea-con-cuerda",
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 10, "kg": 4.5, "rir": 8, "descanso": "2 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 40, "kg": 18, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 40, "kg": 18, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 35, "kg": 15.8}}
+          ]
+        },
+        {
+          "ejercicio": "triceps-en-polea-tras-nuca",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 35, "kg": 15.8, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 35, "kg": 15.8, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 30, "kg": 13.6}}
+          ]
+        }
+      ]
+    },
+    "martes": {
+      "nombre": "Pull",
+      "emoji": "🧗",
+      "ejercicios": [
+        {
+          "ejercicio": "pull-over",
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 25, "kg": 11.3, "rir": 8, "descanso": "2 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 50, "kg": 22.7, "rir": 2, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 50, "kg": 22.7, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 45, "kg": 20.4}}
+          ]
+        },
+        {
+          "ejercicio": "jalon-con-barra-en-prono",
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 60, "kg": 27.2, "rir": 8, "descanso": "2 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 110, "kg": 50, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 110, "kg": 50, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "jalon-con-barra-en-prono-2",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 120, "kg": 54.4, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 120, "kg": 54.4, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "remo-en-banco",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 30, "kg": 15, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 30, "kg": 15, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 20, "kg": 10}}
+          ]
+        },
+        {
+          "ejercicio": "predicador-de-biceps",
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 20, "kg": 9.1, "rir": 8, "descanso": "2 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 35, "kg": 15.9, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 35, "kg": 15.9, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "8-10", "tipo": "efectiva", "lb": 35, "kg": 15.9, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "ejercicio": "curl-en-martillo-cruzado-con-mancuernas",
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 30, "kg": 13.6, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 25, "kg": 11.3, "rir": 1, "descanso": "4-5 min"}
+          ]
+        },
+        {
+          "biserie": ["curl-invertido-de-biceps-con-mancuernas", "curl-concentrado-de-antebrazo-con-mancuerna"],
+          "series": [
+            {"reps": "6-8", "tipo": "efectiva", "lb": 15, "kg": 6.8, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 15, "kg": 6.8, "rir": 1, "descanso": "4-5 min"}
+          ]
+        }
+      ]
+    },
+    "miercoles": {
+      "nombre": "Pierna 1",
+      "emoji": "🦵",
+      "ejercicios": [
+        {
+          "biserie": ["aductor-externo-en-maquina", "aductor-interno-en-maquina"],
+          "series": [
+            {"reps": "6", "tipo": "aproximada", "lb": 45, "kg": 20.4, "rir": 8, "descanso": "2 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 65, "kg": 29.5, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 65, "kg": 29.5, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 65, "kg": 29.5, "rir": 1, "descanso": "4-5 min"}
+          ]
+        }
+      ]
+    },
+    "jueves": null,
+    "viernes": null,
+    "sabado": null,
+    "domingo": null
+  },
+  "excepciones": {}
+}

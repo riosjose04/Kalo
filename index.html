@@ -5,18 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Mi dieta">
+<meta name="apple-mobile-web-app-title" content="Kalo">
 <meta name="theme-color" content="#fff4c9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1f1b0e" media="(prefers-color-scheme: dark)">
-<title>Mi dieta</title>
+<title>Kalo</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header>
-  <div class="bar"><div><h1 id="dia">&nbsp;</h1><p id="fecha"></p></div><button id="hoy" hidden>Hoy</button></div>
+  <div class="bar"><div><p class="brand">🔥 Kalo</p><h1 id="dia">&nbsp;</h1><p id="fecha"></p></div><button id="hoy" hidden>Hoy</button></div>
   <nav id="semana" aria-label="Semana"></nav>
 </header>
 <main id="app"></main>
+<div id="rest" hidden><span class="t"></span><button data-rest="-30">−30 s</button><button data-rest="30">+30 s</button><button data-rest="x" aria-label="Cerrar">✕</button><div class="rb"><i></i></div></div>
+<nav class="tabs" aria-label="Secciones">
+  <button data-tab="dieta"><span>🍽️</span>Dieta</button>
+  <button data-tab="rutina"><span>🏋️</span>Rutina</button>
+</nav>
+<script src="rutina.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

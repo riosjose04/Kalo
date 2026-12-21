@@ -1,22 +1,72 @@
-# Mi dieta
+# Kalo 🔥
 
-Web estática (HTML + CSS + JS, sin servidor ni base de datos) pensada para iPhone.
+Web estática (HTML + CSS + JS, sin servidor ni base de datos) para iPhone, con dos secciones: **Dieta** y **Rutina**.
 
 ## Publicar en GitHub Pages
-1. Sube estos 4 archivos (`index.html`, `styles.css`, `app.js`, `diet.json`) a la raíz de un repositorio.
-2. En el repo: **Settings → Pages → Deploy from a branch → main / (root)**.
+1. Sube todos los archivos a la raíz de un repositorio (`index.html`, `styles.css`, `app.js`, `rutina.js`, `diet.json`, `rutina.json`).
+2. **Settings → Pages → Deploy from a branch → main / (root)**.
 3. Abre la URL en Safari y usa **Compartir → Añadir a pantalla de inicio**.
 
-## Actualizar la dieta
-Edita `diet.json` directo en GitHub (botón del lápiz) y haz *commit*. Al recargar, la app muestra los cambios.
+## Dieta (`diet.json`)
+- `semana`: plan base por día (`lunes` … `domingo`, sin tildes). `excepciones`: plan para una fecha concreta (`"2026-12-25": {...}`).
+- Comida: `nombre`, `icono`, `kcal`, `items` (lista de textos). Opcionales: `max`, `aprox`, `libre`, `nota`.
 
-- `semana`: plan base por día (`lunes` … `domingo`, sin tildes).
-- `excepciones`: plan para una fecha concreta, que reemplaza al día de la semana. Ejemplo:
-  `"excepciones": { "2026-12-25": { "kcal": 2500, "comidas": [ ... ] } }`
-- Cada comida: `nombre`, `icono`, `kcal`, `items` (lista de textos).
-  Opcionales: `max: true` ("Máx."), `aprox: true` ("≈"), `libre: true`, `nota`.
-  Sin `kcal` se muestra "Libre"; con `items: []` se muestra como "Sin comida".
+## Rutina (`rutina.json`)
+Tiene cinco bloques:
+
+| Clave | Para qué sirve |
+|---|---|
+| `guia` | Textos de la guía rápida (RIR, tipos de serie, técnicas). |
+| `grupos` | Un grupo muscular → `emoji` y `color`. Para crear uno nuevo, agrégalo aquí. |
+| `ejercicios` | Catálogo: cada ejercicio se define **una sola vez** con un id. |
+| `dias` | La rutina de cada día: `lunes` … `domingo`. Los días sin cargar van en `null`. |
+| `excepciones` | Rutina para una fecha concreta, igual que en la dieta. |
+
+### 1. Ejercicio en el catálogo (`ejercicios`)
+```json
+"press-plano-banca-con-mancuernas": {
+  "nombre": "Press Plano Banca con Mancuernas",
+  "tipo": "Fuerza",
+  "grupo": "Pecho",
+  "musculos": ["Pectoral", "Tríceps"],
+  "imagen": "https://.../ejercicio.gif",
+  "instrucciones": "Túmbate de espaldas en el banco plano..."
+}
+```
+- El id (la clave) va en minúsculas, sin tildes ni espacios (usa guiones).
+- `grupo` debe existir en `grupos`.
+- `tipo`, `musculos`, `imagen` e `instrucciones` quedan ocultos tras el botón "Ver técnica".
+- Si `imagen` no termina en `.gif/.png/.jpg/.webp`, se muestra como enlace "Ver demostración".
+
+### 2. Día (`dias`)
+```json
+"jueves": {
+  "nombre": "Push 2",
+  "emoji": "🏋️",
+  "ejercicios": [
+    { "ejercicio": "pec-deck", "series": [ ... ] },
+    { "biserie": ["curl-invertido-de-biceps-con-mancuernas", "curl-concentrado-de-antebrazo-con-mancuerna"], "series": [ ... ] }
+  ]
+}
+```
+- Ejercicio normal: `"ejercicio": "<id>"`.
+- Bi-serie: `"biserie": ["<id1>", "<id2>"]`. Las series se comparten (mismas reps y peso para ambos).
+- El orden de la lista es el orden en pantalla.
+
+### 3. Serie (`series`)
+```json
+{ "reps": "4-6", "tipo": "efectiva", "lb": 40, "kg": 18, "rir": 1, "descanso": "4-5 min" }
+```
+| Campo | Valores |
+|---|---|
+| `reps` | Texto: `"6"` o `"6-8"`. |
+| `tipo` | `"aproximada"` o `"efectiva"`. |
+| `lb` / `kg` | Números. Si omites `kg`, se calcula desde `lb`. |
+| `peso` | Opcional, texto libre si no hay peso en lb (ej. `"Peso corporal"`). |
+| `rir` | Número (0, 1, 2…). Define el color: 0 rojo, 1-2 naranja, 3-4 amarillo, 5+ azul. |
+| `descanso` | `"2 min"`, `"4-5 min"` o `"90 s"`. Al marcar la serie arranca el temporizador (con el valor mayor del rango). |
+| `dropset` | Opcional: `{ "reps": "2-4", "lb": 35, "kg": 15.8 }`. |
 
 ## Seguimiento
-Lo que marcas se guarda solo en tu iPhone (localStorage), por fecha. No se sincroniza con otros dispositivos.
-Si cambias la lista de alimentos de un día que ya marcaste, las marcas de ese día pueden quedar desalineadas; usa "Reiniciar el día".
+Lo que marcas se guarda solo en tu iPhone (localStorage), por fecha y por sección. No se sincroniza con otros dispositivos.
+Si cambias la lista de alimentos o series de un día que ya marcaste, las marcas pueden desalinearse: usa "Reiniciar el día".

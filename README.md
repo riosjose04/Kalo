@@ -2,11 +2,6 @@
 
 Web estática (HTML + CSS + JS, sin servidor ni base de datos) para iPhone, con dos secciones: **Dieta** y **Rutina**.
 
-## Publicar en GitHub Pages
-1. Sube todos los archivos a la raíz de un repositorio (`index.html`, `styles.css`, `app.js`, `rutina.js`, `diet.json`, `rutina.json`).
-2. **Settings → Pages → Deploy from a branch → main / (root)**.
-3. Abre la URL en Safari y usa **Compartir → Añadir a pantalla de inicio**.
-
 ## Dieta (`diet.json`)
 - `semana`: plan base por día (`lunes` … `domingo`, sin tildes). `excepciones`: plan para una fecha concreta (`"2026-12-25": {...}`).
 - Comida: `nombre`, `icono`, `kcal`, `items` (lista de textos). Opcionales: `max`, `aprox`, `libre`, `nota`.

@@ -104,3 +104,15 @@ summary::-webkit-details-marker{display:none}
 .guia summary{font-size:15px;color:var(--tx);padding:0}
 .guia h3{margin:16px 0 8px;font-size:14px}
 .guia p{margin:7px 0;font-size:14px;color:var(--mu);line-height:1.5}
+
+/* ---------- Video de demostración (sin controles del navegador) ---------- */
+.vid{margin:6px 0 10px;min-height:200px;border-radius:16px;overflow:hidden;background:#fff;display:grid;place-items:center}
+.vid video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+video::-webkit-media-controls,video::-webkit-media-controls-enclosure,video::-webkit-media-controls-panel,video::-webkit-media-controls-overlay-play-button,video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none;opacity:0;pointer-events:none}
+.reset[hidden]{display:none}
+
+/* ---------- Secciones especiales ---------- */
+.sech{display:flex;align-items:center;gap:12px;margin-top:8px;padding:14px 16px;border-radius:22px;background:color-mix(in srgb,var(--ac) 22%,transparent)}
+.sech h2{margin:0;font-size:19px;font-weight:750}
+.sech p{margin:2px 0 0;font-size:13px;color:var(--mu)}
+.sech .ico{background:color-mix(in srgb,var(--ac) 35%,transparent)}

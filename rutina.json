@@ -100,7 +100,7 @@
       "grupo": "Pecho",
       "musculos": ["Pectoral", "Tríceps"],
       "imagen": "https://api.smartworkout.app/asset/video/5081d5c0-5262-45ba-a047-d3d652978d8a.mp4",
-      "instrucciones": "Acuéstate de espaldas en un banco inclinado (no demasiado empinado, de lo contrario trabajarás demasiado los hombros). Sostenga las mancuernas con ambas manos, con las palmas hacia adentro, los brazos ligeramente doblados y perpendiculares a su cuerpo. Baja los brazos a los lados hasta que las manos estén a la altura de los hombros. Sus codos deben estar alineados entre sí, perpendiculares a su cuerpo y paralelos al suelo. Mientras exhala, vuelva a la posición inicial sin extender los brazos o doblar los codos."
+      "instrucciones": "Acuéstate de espaldas en un banco inclinado (no demasiado empinado, de lo contrario trabajarás demasiado los hombros). Sostenga las mancuernas con ambas manos, con las palmas hacia adentro, los brazos ligeramente doblados y perpendiculares a su cuerpo. Baja los brazos a los lados hasta que las manos estén a la altura de los hombros.Sus codos deben estar alineados entre sí, perpendiculares a su cuerpo y paralelos al suelo. Mientras exhala, vuelva a la posición inicial sin extender los brazos o doblar los codos."
     },
     "pec-deck": {
       "nombre": "Pec Deck",
@@ -303,6 +303,35 @@
       "instrucciones": "Sentado, con los tobillos bajo los rodillos, enrolla el tronco hacia adelante contra la pila de peso. El trabajo lo hace el recto abdominal, en todo el frente del abdomen, desde debajo del esternón hasta debajo del ombligo; los oblicuos, a los lados de la cintura, solo ayudan. Con su recorrido guiado y saltos de peso pequeños, esta máquina va bien para principiantes, para quien tiene problemas para bajar al suelo y para quien quiere progresar en abdominales igual que en cualquier otro ejercicio."
     }
   },
+  "secciones": {
+    "abdomen-con-carga": {
+      "nombre": "Abdomen con carga",
+      "emoji": "🧱",
+      "ejercicios": [
+        {
+          "ejercicio": "elevacion-silla-romana",
+          "series": [
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0},
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0}
+          ]
+        },
+        {
+          "ejercicio": "crunch-abdominal",
+          "series": [
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0},
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0}
+          ]
+        },
+        {
+          "ejercicio": "rueda-abdominal",
+          "series": [
+            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0},
+            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0}
+          ]
+        }
+      ]
+    }
+  },
   "dias": {
     "lunes": {
       "nombre": "Push",
@@ -422,7 +451,8 @@
             {"reps": "6-8", "tipo": "efectiva", "lb": 15, "kg": 6.8, "rir": 1, "descanso": "4-5 min"}
           ]
         }
-      ]
+      ],
+      "secciones": ["abdomen-con-carga"]
     },
     "miercoles": {
       "nombre": "Pierna 1",
@@ -477,7 +507,7 @@
           "ejercicio": "curl-femoral-acostado-unilateral",
           "series": [
             {"reps": "6-8", "tipo": "efectiva", "lb": 25, "kg": 11.3, "rir": 1, "descanso": "4-5 min"},
-            {"reps": "6-8", "tipo": "efectiva", "lb": 25, "kg": 11.3, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 25, "kg": 11.3, "rir": 1, "descanso": "4-5 min"}
          ]
         }
       ]
@@ -558,7 +588,8 @@
             {"reps": "6-8", "tipo": "efectiva", "lb": 40, "kg": 18, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 35, "kg": 15.8}}
           ]
         }
-      ]
+      ],
+      "secciones": ["abdomen-con-carga"]
     },
     "viernes": {
       "nombre": "Pierna 2",
@@ -587,7 +618,7 @@
           "series": [
             {"reps": "6", "tipo": "aproximada", "lb": 15.4, "kg": 7, "rir": 8, "descanso": "2 min"},
             {"reps": "6-8", "tipo": "efectiva", "lb": 30.8, "kg": 14, "rir": 1, "descanso": "4-5 min"},
-            {"reps": "6-8", "tipo": "efectiva", "lb": 30.8, "kg": 14, "rir": 1, "descanso": "4-5 min"},
+            {"reps": "6-8", "tipo": "efectiva", "lb": 30.8, "kg": 14, "rir": 1, "descanso": "4-5 min"}
           ]
         },
         {

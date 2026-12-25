@@ -75,10 +75,14 @@ function render(){
   $('#hoy').hidden=isToday;
   renderWeek();
   $('#app').innerHTML=tab==='rutina'?rRender(sel):dietaHtml();
+  document.querySelectorAll('#app video[src]').forEach(playVid);
   document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('act',b.dataset.tab===tab));
 }
 const keepScroll=()=>{const y=scrollY;render();scrollTo(0,y)};
 function go(d,top=true){sel=d;openEx.clear();render();if(top)scrollTo({top:0})}
+
+/* ---------- Video de demostración: en bucle, mudo, sin controles ---------- */
+function playVid(v){v.muted=true;v.defaultMuted=true;const p=v.play();if(p&&p.catch)p.catch(()=>{})}
 
 /* ---------- Temporizador de descanso ---------- */
 let rt=null;
@@ -109,6 +113,7 @@ function restBtn(v){
 
 /* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
+  if(e.target.tagName==='VIDEO'){playVid(e.target);return}
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.tab){tab=b.dataset.tab;try{localStorage.setItem('kalo:tab',tab)}catch{}openEx.clear();render();scrollTo({top:0});return}
   if(b.dataset.rest!==undefined)return restBtn(b.dataset.rest);
@@ -119,8 +124,13 @@ document.addEventListener('click',e=>{
 
 document.addEventListener('toggle',e=>{
   const d=e.target,k=d.dataset&&d.dataset.k;if(!k)return;
-  if(d.open){openEx.add(k);d.querySelectorAll('img[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src')})}else openEx.delete(k);
+  if(d.open){
+    openEx.add(k);
+    d.querySelectorAll('[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src')});
+    d.querySelectorAll('video').forEach(playVid);
+  }else{openEx.delete(k);d.querySelectorAll('video').forEach(v=>v.pause())}
 },true);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)document.querySelectorAll('video[src]').forEach(v=>{if(v.closest('details[open]'))playVid(v)})});
 
 let sx,sy;
 document.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});

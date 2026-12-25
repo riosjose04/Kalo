@@ -311,22 +311,22 @@
         {
           "ejercicio": "elevacion-silla-romana",
           "series": [
-            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0},
-            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0}
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0, "descanso": "2 min"},
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 10, "rir": 0, "descanso": "2 min"}
           ]
         },
         {
           "ejercicio": "crunch-abdominal",
           "series": [
-            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0},
-            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0}
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0, "descanso": "2 min"},
+            {"reps": "Al fallo", "tipo": "efectiva", "kg": 40, "rir": 0, "descanso": "2 min"}
           ]
         },
         {
           "ejercicio": "rueda-abdominal",
           "series": [
-            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0},
-            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0}
+            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0, "descanso": "2 min"},
+            {"reps": "Al fallo", "tipo": "efectiva", "peso": "Sin peso", "rir": 0, "descanso": "2 min"}
           ]
         }
       ]

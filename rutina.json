@@ -79,6 +79,10 @@
     "Cardio": {
       "emoji": "🏃",
       "color": "#06b6d4"
+    },
+    "Abdominales": {
+      "emoji": "🍫",
+      "color": "#a15123"
     }
   },
   "ejercicios": {
@@ -167,7 +171,7 @@
       "tipo": "Fuerza",
       "grupo": "Espalda",
       "musculos": ["Dorsal", "Trapecio", "Bíceps"],
-      "imagen": "https://api.smartworkout.app/asset/video/452136c7-f3ef-4d04-8e91-2de2b9893b5b.mp4,
+      "imagen": "https://api.smartworkout.app/asset/video/452136c7-f3ef-4d04-8e91-2de2b9893b5b.mp4",
       "instrucciones": "Siéntate con el pecho en la almohadilla y tira de las empuñaduras hasta las costillas bajas. Trabajan los costados de la espalda (dorsal ancho y redondo mayor), la zona entre las escápulas (trapecio medio e inferior) y la parte posterior del hombro (deltoides posterior, infraespinoso y redondo menor); bíceps y antebrazos ayudan. La almohadilla fija el torso, evita el balanceo y no carga la zona lumbar: puedes llevar las series cerca del fallo aunque vengas de sentadillas o peso muerto. Aquí el agarre es neutro, con los codos cerca del cuerpo."
     },
     "remo-en-banco": {
@@ -273,8 +277,31 @@
       "musculos": ["Cuádriceps", "Glúteos"],
       "imagen": "https://api.smartworkout.app/asset/video/aed448e3-12d5-4612-a005-380fed7445c3.mp4",
       "instrucciones": "Con el pie de atrás sobre un banco y una mancuerna en cada mano, baja hasta casi tocar el suelo con la rodilla de atrás y sube con la pierna de delante. Todas las partes del cuádriceps de la pierna delantera trabajan duro, mientras el glúteo medio evita que la rodilla y la pelvis se tambaleen. La pierna de atrás solo hace de apoyo, así que una pierna levanta casi todo el peso y unas mancuernas moderadas se sienten pesadas muy pronto. Muchos la usan como su ejercicio principal de cuádriceps y glúteo cuando la sentadilla con barra no es una opción."
+    },
+    "elevacion-silla-romana": {
+      "nombre": "Elevaciones de Rodillas en Silla Romana con Peso",
+      "tipo": "Core",
+      "grupo": "Abdominales",
+      "musculos": ["Abdominales"],
+      "imagen": "https://api.smartworkout.app/asset/video/e994d983-956a-46d0-8492-966667f03313.mp4",
+      "instrucciones": "Con los antebrazos en las almohadillas de la silla romana y la espalda en el respaldo, sube las rodillas dobladas hasta la cadera y bájalas despacio. Los abdominales superiores hacen la mayor parte del trabajo, los inferiores no se quedan muy atrás y los oblicuos impiden que las piernas se balanceen. Con la espalda apoyada y los antebrazos cargando con tu peso, el agarre nunca se agota antes que el abdomen: esa es la gran ventaja frente a las elevaciones de rodillas colgado. Sirve para principiantes, y cuando 15 repeticiones lentas te resulten fáciles, el siguiente paso son las elevaciones de piernas rectas en la misma silla."
+    },
+    "rueda-abdominal": {
+      "nombre": "Rodamiento con Rueda Abdominal",
+      "tipo": "Fuerza",
+      "grupo": "Abdominales",
+      "musculos": ["Abdominales"],
+      "imagen": "https://api.smartworkout.app/asset/video/835d0511-4051-4a4c-88a0-a022b90dfe43.mp4",
+      "instrucciones": "Arrodíllate en una colchoneta con la rueda abdominal bajo los hombros, hazla rodar hasta dejar el cuerpo casi plano y tráela de vuelta a las rodillas. El recto abdominal hace la mayor parte del trabajo, la parte alta un poco más que la baja, mientras los oblicuos evitan que gires y los dorsales ayudan a traer la rueda. El abdomen trabaja estirado, así que incluso un recorrido corto es más duro que cualquier crunch. Déjalo para cuando ya aguantes una plancha sólida."
+    },
+    "crunch-abdominal": {
+      "nombre": "Crunch abdominal en máquina",
+      "tipo": "Fuerza",
+      "grupo": "Abdominales",
+      "musculos": ["Abdominales"],
+      "imagen": "https://api.smartworkout.app/asset/video/9cfb3911-1f0e-4377-bf77-57b509c1b924.mp4",
+      "instrucciones": "Sentado, con los tobillos bajo los rodillos, enrolla el tronco hacia adelante contra la pila de peso. El trabajo lo hace el recto abdominal, en todo el frente del abdomen, desde debajo del esternón hasta debajo del ombligo; los oblicuos, a los lados de la cintura, solo ayudan. Con su recorrido guiado y saltos de peso pequeños, esta máquina va bien para principiantes, para quien tiene problemas para bajar al suelo y para quien quiere progresar en abdominales igual que en cualquier otro ejercicio."
     }
-    
   },
   "dias": {
     "lunes": {
@@ -580,8 +607,7 @@
             {"reps": "6-8", "tipo": "efectiva", "lb": 100, "kg": 47.6, "rir": 1, "descanso": "4-5 min"},
             {"reps": "6-8", "tipo": "efectiva", "lb": 100, "kg": 47.6, "rir": 1, "descanso": "4-5 min", "dropset": {"reps": "2-4", "lb": 90, "kg": 40.8}}
           ]
-        },
-        ---------------------------------
+        }
       ]
     },
     "sabado": null,

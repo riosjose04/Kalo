@@ -91,7 +91,7 @@
       "tipo": "Fuerza",
       "grupo": "Pecho",
       "musculos": ["Pectoral", "Tríceps"],
-      "imagen": "Videos/pull-over.mp4",
+      "imagen": "videos/press-plano-banca.gif",
       "instrucciones": "Túmbate de espaldas en el banco plano y coge las mancuernas con agarre en pronación (palmas hacia los pies), directamente sobre los hombros con los brazos totalmente extendidos. Las mancuernas no deben estar en contacto, si no una sobre cada pectoral. Junta los omóplatos y saca pecho ligeramente. Baja las mancuernas a ambos lados del pecho. Haz una pausa sin relajar y luego lleva las mancuernas a la posición inicial."
     },
     "press-inclinado-con-mancuernas": {

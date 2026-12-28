@@ -130,6 +130,10 @@ document.addEventListener('toggle',e=>{
     d.querySelectorAll('video').forEach(playVid);
   }else{openEx.delete(k);d.querySelectorAll('video').forEach(v=>v.pause())}
 },true);
+document.addEventListener('error',e=>{
+  const v=e.target;if(!v||v.tagName!=='VIDEO')return;
+  const w=v.closest('.vid');if(w)w.innerHTML=`<a class="lnk" href="${esc(v.currentSrc||v.src)}" target="_blank" rel="noopener">⚠️ No se pudo reproducir aquí. Abrir el video ↗</a>`;
+},true);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)document.querySelectorAll('video[src]').forEach(v=>{if(v.closest('details[open]'))playVid(v)})});
 
 let sx,sy;

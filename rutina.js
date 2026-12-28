@@ -40,7 +40,7 @@ function tech(x,open){
   let h='';const u=x.video||x.imagen;
   if(u){
     const k=mediaKind(u),a=open?'src':'data-src';
-    h+=k==='v'?`<div class="vid"><video ${a}="${esc(u)}" muted loop autoplay playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" controlslist="nodownload nofullscreen noremoteplayback noplaybackrate" tabindex="-1" aria-label="Demostración: ${esc(x.nombre)}"></video></div>`
+    h+=k==='v'?`<div class="vid"><video ${a}="${esc(u)}${u.includes('#')?'':'#t=0.001'}" muted loop autoplay playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" controlslist="nodownload nofullscreen noremoteplayback noplaybackrate" tabindex="-1" aria-label="Demostración: ${esc(x.nombre)}"></video></div>`
       :k==='i'?`<img alt="Demostración: ${esc(x.nombre)}" ${a}="${esc(u)}" onerror="this.style.display='none'">`
       :`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">Ver demostración ↗</a>`;
   }
